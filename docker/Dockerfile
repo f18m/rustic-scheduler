@@ -6,7 +6,7 @@
 #   - uv by version and digest, Python packages by uv.lock (hashes)
 # Supported platforms: linux/amd64, linux/arm64.
 
-ARG PYTHON_IMAGE=python:3.13.18-slim-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3
+ARG PYTHON_IMAGE=python:3.13.18-slim-bookworm@sha256:259123e71b6488a8f4e3fef8bbb35882348f8edbe7e824cdb70740c284a95183
 # The package version, normally `scripts/version.sh` (the Git tag). The build has no
 # Git history to derive it from.
 ARG VERSION=0.0.0.dev0
